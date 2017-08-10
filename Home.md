@@ -5,9 +5,10 @@ This QGIS plugin allows interaction between QGIS and the [XPlan-PostGIS](https:/
 XPlanung ist ein Standard für den Datenaustausch von Bauleitplänen, Raumordnungsplänen und Landschaftsplänen. Weitere Informationen gibt es auf der [Homepage des XPlanungsprojekts](http://www.xplanungwiki.de/). Das xplanung-QGIS-Plugin ermöglicht die Bearbeitung und Anzeige von Daten, die in einer xplan-PostGIS-Datenbank liegen. Dieses Repository enthält die Quelldateien des Plugins, nicht das Plugin selbst.
 
 ## Gliederung
-* Voraussetzungen
-* Konfiguration des Plugins
-* Laden von Objektklassen
-* Laden von Bereichen
-* Digitalisieren von Objekten
-* Bearbeiten von Sachdaten
+* [[Voraussetzungen|Voraussetzungen]]
+* [[Konfiguration des Plugins|Konfiguration]]
+* [[Laden von Objektklassen und Bereichen|Laden]]
+* [[Digitalisieren von Objekten|Digitalisieren]]
+* [[Bearbeiten von Sachdaten|Sachdaten]]
+* [[Arbeiten mit Bereichen|Bereiche]]
+* [[Speichern eigener Stile|Stile]]
