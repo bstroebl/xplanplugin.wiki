@@ -19,7 +19,7 @@ Die editierbare Variante einer Objektart ist, wie der Name schon sagt, editierba
 ## Bereich laden
 
 ### Definition Bereich
-Ein _Bereich_ ist ein inhaltlich oder räumlich abgegrenzter Teil eines Plans, z.B. eine Entwicklungskarte oder ein Detailplan.
+Ein _Bereich_ ist ein mindestens räumlich, teilweise aber zusätzlich inhaltlich abgegrenzter Teil eines Plans, z.B. eine Entwicklungskarte oder ein Detailplan.
 
 ### Laden von Bereichen
 Sie laden einen Bereich über das Menü _Vektor_, Untermenü _XP_Bereich_ - _Bereich laden_. Im folgenden Dialog _Bereichsauswahl_ sehen Sie alle in einem Fachschema enthaltenen Pläne, durch Klick auf das _Plus_ sehen Sie die im jeweiligen Plan enthaltenen Bereiche, von denen Sie **einen** auswählen und laden können. Es werden jeweils nur die Pläne **eines** Fachschemas angezeigt; welches das sein soll, stellen Sie in _Bereichsauswahl beschränken auf_ ein. Dort werden Ihnen selbstverständlich nur die in die Datenbank geladenen Fachschemas zur Auswahl angeboten.
