@@ -1,6 +1,8 @@
 # Speichern eigener Stile
 Wie im Abschnitt über die [[Bereiche]] erläutert, können Sie für jede Objektart für jeden Bereich einen eigenen Darstellungsstil für QGIS festlegen. Sei es, dass Ihnen die Farbe des Standardstils nicht gefällt oder dass Sie weitere Unterteilungen benötigen. Sie können natürlich auch den Standardstil durch einen eigenen Stil ersetzen.
 
+Voraussetzung für das Speichern eigener Stile sind Schreibrechte auf die Tabelle `QGIS.layer`.
+
 ## Erzeugen eines eigenen Stils
 Üblicherweise sollten Sie, sofern vorhanden, mit dem Standardstil starten. [[Laden]] Sie also die Objektart, für die Sie einen eigenen Stil benötigen und laden Sie insbesondere die Darstellungsvariante, wählen Sie dafür den Stil _XP_Standard_. Nun bearbeiten Sie den Stil, die Beschriftung etc., bis Sie mit der Darstellung zufrieden sind.
 
