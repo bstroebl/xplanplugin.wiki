@@ -14,3 +14,4 @@ Das Plugin kann über den Erweiterungsmanager von QGIS aus dem [QGIS-Erweiterung
 * [[Bearbeiten von Sachdaten|Sachdaten]]
 * [[Arbeiten mit Bereichen|Bereiche]]
 * [[Speichern eigener Stile|Stile]]
+* [[TODO-Liste|TODO]]
