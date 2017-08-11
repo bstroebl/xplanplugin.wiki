@@ -1,6 +1,6 @@
 # Laden von Objektarten und Bereichen
 
-## Definition Objektarten
+## Definition Objektart
 Objektarten sind die Strukturen, in die XPlanungsobjekte abgespeichert werden. Ein Objekt in diesem Sinne ist eine Geometrie (Punkt, Linie oder Polygon) mit ihren jeweiligen Sachattributen. Welche Attribute das sind, entscheidet die Objektart. Eine Grünfläche z.B. hat andere Attribute als eine Wohnbaufläche. Eine Objektart entspricht damit einem Layer in QGIS.
 
 Übersichten der Kernobjektarten sind [hier](http://www.xplanungwiki.de/index.php?title=Spezifikationen) verlinkt (folgen Sie dem Link je nach der eingesetzten Version von XPlanung).
