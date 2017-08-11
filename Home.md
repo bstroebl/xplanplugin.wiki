@@ -9,7 +9,7 @@ Das Plugin kann über den Erweiterungsmanager von QGIS aus dem [QGIS-Erweiterung
 ## Gliederung
 * [[Voraussetzungen|Voraussetzungen]]
 * [[Konfiguration des Plugins|Konfiguration]]
-* [[Laden von Objektklassen und Bereichen|Laden]]
+* [[Laden von Objektarten und Bereichen|Laden]]
 * [[Digitalisieren von Objekten|Digitalisieren]]
 * [[Bearbeiten von Sachdaten|Sachdaten]]
 * [[Arbeiten mit Bereichen|Bereiche]]
