@@ -1,4 +1,3 @@
-# Voraussetzungen
 ## QGIS
 QGIS in Version 2.14 oder höher, nicht aber QGIS 3.*
 ## PostGIS-Datenbank
