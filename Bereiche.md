@@ -1,6 +1,10 @@
 # Arbeiten mit Bereichen
 
-Ein _Bereich_ ist ein mindestens räumlich, teilweise aber zusätzlich inhaltlich abgegrenzter Teil eines Plans, z.B. eine Entwicklungskarte oder ein Detailplan, vereinfacht gesagt eine Zusammenstellung von Inhalten in einer "Karte". Ein Plan (z.B. BPlan XY) wiederum besteht stets aus einem oder mehreren solcher Bereiche. Wird ein Objekt einem Bereich zugewiesen, wird es Teil dieser "Karte" und damit beim [[Laden des Bereichs|Laden]] in QGIS dargestellt. Da eine XPlanGML-Datei stets einen Plan mit seinen Bereichen und den darin enthaltenen Objekten beinhaltet, sind Objekte, die in keinem Bereich enthalten sind, gewissermaßen sinnlos.
+## Zusammenhang zwischen Bereich und Plan
+Ein _Bereich_ ist ein mindestens räumlich (teilweise aber zusätzlich inhaltlich) abgegrenzter Teil eines Plans, z.B. eine Entwicklungskarte oder ein Detailplan, vereinfacht gesagt eine Zusammenstellung von Planinhalten in einer "Karte". Ein Plan wiederum besteht stets aus einem oder mehreren solcher Bereiche.
+In der Praxis sollten Sie also als erstes ein Planobjekt anlegen (z.B. BP_Plan "Wohnen am Wasser") und dann Bereiche dafür (z.B: "Geltungsbereich 1", "Geltungsbereich 2").
+
+Wird ein Objekt einem Bereich zugewiesen, wird es Teil dieser "Karte" und damit beim [[Laden des Bereichs|Laden]] in QGIS dargestellt. Da eine XPlanGML-Datei stets einen Plan mit seinen Bereichen und den darin enthaltenen Objekten beinhaltet, sind Objekte, die in keinem Bereich enthalten sind, gewissermaßen sinnlos.
 
 Ein Objekt kann nur originärer Inhalt eines Bereichs sein, der dem selben Fachschema entstammt, wie seine Objektart, also z.B. können nur BP_*-Objekte originärer Inhalt eines konkreten BP_Bereichs sein. Sollen Objekte eines anderen Fachschemas in einem Bereich mit angezeigt werden, gibt es die Möglichkeit, sie _nachrichtlich_ zu _übernehmen_.
 
