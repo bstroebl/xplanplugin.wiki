@@ -8,4 +8,4 @@ Sie können mittels eines QGIS-Filters z.B. nur Objekte bestimmter Objektarten o
 Achten Sie, insbesondere bei Flächenschlussobjekten auf topologisch sauberes Arbeiten.
 
 ## In Bereiche digitalisieren
-Neu digitalisierte Objekte können automatisch einem oder meheren Bereichen zugewiesen werden. Dafür müssen Sie diese Bereiche als [[aktive Bereiche|Bereiche]] festlegen.
+Neu digitalisierte Objekte können automatisch einem oder mehreren Bereichen zugewiesen werden. Dafür müssen Sie diese Bereiche als [[aktive Bereiche|Bereiche]] festlegen.
