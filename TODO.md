@@ -5,7 +5,6 @@ Dies ist eine Aufzählung derjenigen Funktionen die z.Zt. nicht implementiert si
 
 Zu allen Punkten sind Zuarbeiten erwünscht.
 
-* Import von XPlanGML
 * Export nach XPlanGML, hier kann sich evtl. mit dem _Humbold Alignement Editor_ [HALE](https://www.wetransform.to/products/halestudio/) beholfen werden
 * Standardstile für diverse Objektarten
 * svg-Graphiken für diverse Objektarten
