@@ -9,6 +9,7 @@ Das Plugin kann über den Erweiterungsmanager von QGIS aus dem [QGIS-Erweiterung
 # Gliederung
 * [[Voraussetzungen|Voraussetzungen]]
 * [[Konfiguration des Plugins|Konfiguration]]
+* [[Importieren von XPlanGML-Dateien|Importieren]]
 * [[Laden von Objektarten und Bereichen|Laden]]
 * [[Digitalisieren von Objekten|Digitalisieren]]
 * [[Bearbeiten von Sachdaten|Sachdaten]]
