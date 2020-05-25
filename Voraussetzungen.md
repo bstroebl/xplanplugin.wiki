@@ -1,5 +1,5 @@
 ## QGIS
-QGIS in Version 2.14 oder höher, nicht aber QGIS 3.*
+QGIS in Version 3.*
 ## PostGIS-Datenbank
 PostGIS-Datenbank, in die Schemas aus [XPlan-PostGIS](https://github.com/bstroebl/xplanPostGIS) geladen wurden
 ## QGIS-Plugin Data-Driven Input Mask
